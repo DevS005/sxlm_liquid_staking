@@ -1,0 +1,47 @@
+{
+  "network": "testnet",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "horizonUrl": "https://horizon-testnet.stellar.org",
+  "sorobanUrl": "https://soroban-testnet.stellar.org",
+  "deployed_at": "2025-02-07",
+  "version": "2.2.0",
+  "contracts": {
+    "sxlm_token": {
+      "address": "CDVDH7B7PMKDWTL2XG65NMTUXRAMCOVWUU2NWJMO2RHU444GRCQR6UW5",
+      "name": "Staked XLM",
+      "symbol": "sXLM",
+      "decimals": 7
+    },
+    "vault": {
+      "address": "CCPQCPQYS3ILXSSZ6QHV2IFZV3VOE4LGQM2RDQY7OE3QOXFJLBSLTEF2"
+    },
+    "yield_strategy": {
+      "address": "CABQXPUO34ZPJ3BVUMQA3VDJBSZIOEA3QAPXYLJEE43I5F24S56YMMYB"
+    },
+    "xlm_native_sac": {
+      "address": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC"
+    }
+  },
+  "integrations": {
+    "soroswap": {
+      "router": "CCJUD55AG6W5HAI5LRVNKAE5WDP5XGZBUDS5WNTIVDU7O264UZZE7BRD",
+      "factory": "CDP3HMUH6SMS3S7NPGNDJLULCOXXEPSHY4JKUKMBNQMATHDHWXRRJTBY",
+      "xlm_usdc_pair": "CCBX3NZTCQLQFSPG7HBOKL4P2RVPOPVFHDNRTOSCCJWBTPL2GHEH7RQS",
+      "usdc_token": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA"
+    }
+  },
+  "admin": "GAUBEVSJBCR3LYNIK2JUQYWNEFLE43E73MBD3ZEXL6Q43EPHSERZXVNY",
+  "explorer_links": {
+    "sxlm_token": "https://stellar.expert/explorer/testnet/contract/CDVDH7B7PMKDWTL2XG65NMTUXRAMCOVWUU2NWJMO2RHU444GRCQR6UW5",
+    "vault": "https://stellar.expert/explorer/testnet/contract/CCPQCPQYS3ILXSSZ6QHV2IFZV3VOE4LGQM2RDQY7OE3QOXFJLBSLTEF2",
+    "yield_strategy": "https://stellar.expert/explorer/testnet/contract/CABQXPUO34ZPJ3BVUMQA3VDJBSZIOEA3QAPXYLJEE43I5F24S56YMMYB"
+  },
+  "features": {
+    "ttlManagement": true,
+    "reentrancyProtection": true,
+    "depositCaps": true,
+    "slippageProtection": true,
+    "soroswapIntegration": true,
+    "onChainYieldStrategy": true
+  }
+}
